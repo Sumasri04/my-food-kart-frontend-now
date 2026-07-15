@@ -1,0 +1,223 @@
+{
+  "project_info": {
+    "project_number": "561809267214",
+    "firebase_url": "https://my-food-kart-default-rtdb.firebaseio.com",
+    "project_id": "my-food-kart",
+    "storage_bucket": "my-food-kart.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:561809267214:android:f33416aa143f5728983a5f",
+        "android_client_info": {
+          "package_name": "com.myfoodkart.driverapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "561809267214-3j89ohijap9efdeuqm0b91htkdj3bprn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.myfoodkart.driverapp",
+            "certificate_hash": "cea0819a822d3821c276215ee2c428646caf87cb"
+          }
+        },
+        {
+          "client_id": "561809267214-n324m1ahl9gin6lu6iheopuirl99sjis.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqR7bKHfkuSB91392FCzZA1OTOMmoxrKY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "561809267214-n324m1ahl9gin6lu6iheopuirl99sjis.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "561809267214-23vthlf5maj8l5b52j5o1airsjs6tr4p.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.myfoodkart.driverapp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:561809267214:android:dbd60207c7263955983a5f",
+        "android_client_info": {
+          "package_name": "com.myfoodkart.seller"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "561809267214-n324m1ahl9gin6lu6iheopuirl99sjis.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqR7bKHfkuSB91392FCzZA1OTOMmoxrKY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "561809267214-n324m1ahl9gin6lu6iheopuirl99sjis.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "561809267214-23vthlf5maj8l5b52j5o1airsjs6tr4p.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.myfoodkart.driverapp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:561809267214:android:cd2d7400967f5bab983a5f",
+        "android_client_info": {
+          "package_name": "com.myfoodkart.sellerapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "561809267214-6a4b3kcctg0g6kb45hu7706tq4ciegt6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.myfoodkart.sellerapp",
+            "certificate_hash": "cea0819a822d3821c276215ee2c428646caf87cb"
+          }
+        },
+        {
+          "client_id": "561809267214-n324m1ahl9gin6lu6iheopuirl99sjis.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqR7bKHfkuSB91392FCzZA1OTOMmoxrKY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "561809267214-n324m1ahl9gin6lu6iheopuirl99sjis.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "561809267214-23vthlf5maj8l5b52j5o1airsjs6tr4p.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.myfoodkart.driverapp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:561809267214:android:55bcfbb072f3563c983a5f",
+        "android_client_info": {
+          "package_name": "com.myfoodkart.userapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "561809267214-e72a9tqfg7dr1q7kvhht404lqg3voli4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.myfoodkart.userapp",
+            "certificate_hash": "b1557aa994eee6b102e095abaf65ece3f6359a30"
+          }
+        },
+        {
+          "client_id": "561809267214-ud65cduhmnr9le9bgajg857lme9s3l61.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.myfoodkart.userapp",
+            "certificate_hash": "cea0819a822d3821c276215ee2c428646caf87cb"
+          }
+        },
+        {
+          "client_id": "561809267214-n324m1ahl9gin6lu6iheopuirl99sjis.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqR7bKHfkuSB91392FCzZA1OTOMmoxrKY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "561809267214-n324m1ahl9gin6lu6iheopuirl99sjis.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "561809267214-23vthlf5maj8l5b52j5o1airsjs6tr4p.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.myfoodkart.driverapp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:561809267214:android:e0851d30cc217a72983a5f",
+        "android_client_info": {
+          "package_name": "com.myfoodkartseller.sellerapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "561809267214-n324m1ahl9gin6lu6iheopuirl99sjis.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqR7bKHfkuSB91392FCzZA1OTOMmoxrKY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "561809267214-n324m1ahl9gin6lu6iheopuirl99sjis.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "561809267214-23vthlf5maj8l5b52j5o1airsjs6tr4p.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.myfoodkart.driverapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
